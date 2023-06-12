@@ -12,10 +12,7 @@ Constants :
 The Phase field evolution equation is given by ;
 
 $$
-\frac{1}{M_{\phi}} \frac{\partial \phi}{\partial t}
-= \nabla .(\epsilon^2_{\phi}\nabla\phi) 
-+ Wg^{\prime}(\phi)
-+ h^\prime(\phi)[ f^L(c_L) - f^S(c_S) - (c_L - c_S)f^L_{c_L}(c_L)  ] 
+\frac{1}{M_{\phi}} \frac{\partial \phi}{\partial t}= \nabla .(\epsilon^2_{\phi}\nabla\phi) + Wg^{\prime}(\phi)+ h^\prime(\phi)[ f^L(c_L) - f^S(c_S) - (c_L - c_S)f^L_{c_L}(c_L)  ] 
 $$
 
 * The first RHS term can be expanded as : 
