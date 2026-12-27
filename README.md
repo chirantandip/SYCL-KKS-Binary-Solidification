@@ -7,12 +7,6 @@ It uses the Kim-Kim-Suzuki (KKS) model, with cubic interface anisotropy, an
 anti-trapping current and a temperature field with latent heat. The free
 energies in use are for aluminium-silicon (Al-Si).
 
-![Phase field and concentrations at the end of the default run](docs/images/final_state.png)
-
-*End of the default run on a 260 x 260 mesh: phase field φ (1 = solid,
-0 = liquid), overall concentration X₁, and the concentrations X_l and X_s of the
-liquid and solid phases. Axes are grid points.*
-
 ## Requirements
 
 - Linux
