@@ -2,27 +2,26 @@
  * A Generalized Microstructure Simulation Program
  */
 
-#include <CL/sycl.hpp>
+#include <sycl/sycl.hpp>
 #include <oneapi/dpl/random>
 
 #include <bits/stdc++.h>
 
-#include "input.h"
-#include "./src/global_variables.h"
+#include "./global_variables.h"
 using namespace VAR;
-#include "./lib/init.h"
-// #include "./gibbs/GLiq.h"
-// #include "./gibbs/GLiq.c"
-// #include "./gibbs/GSol.h"
-// #include "./gibbs/GSol.c"
-#include "./gibbs/G_v4.h"
-#include "./src/GE_solvers.h"
-#include "./lib/operators.h"
-#include "./src/KKS.h"
-#include "./src/KKS2D.cpp"
-// #include "./src/KKS3D.cpp"
-#include "./lib/iterate.h"
-#include "./lib/io.h"
+#include "../lib/init.h"
+// #include "../gibbs/GLiq.h"
+// #include "../gibbs/GLiq.c"
+// #include "../gibbs/GSol.h"
+// #include "../gibbs/GSol.c"
+#include "../gibbs/G_v4.h"
+#include "./GE_solvers.h"
+#include "../lib/operators.h"
+#include "./KKS.h"
+#include "./KKS2D.cpp"
+// #include "./KKS3D.cpp"
+#include "../lib/iterate.h"
+#include "../lib/io.h"
 
 int main(int num_arg, char *arg_list[])
 {

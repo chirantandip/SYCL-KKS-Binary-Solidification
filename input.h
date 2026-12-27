@@ -1,5 +1,0 @@
-
-
-/**
- * END OF GOBAL VAR FILE
-*/

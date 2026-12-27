@@ -1,0 +1,13 @@
+# compiled program
+/main
+
+# simulation output (written by the program, see run.sh)
+/out/
+
+# archives
+*.zip
+
+# editors and notebooks
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
